@@ -1,0 +1,12 @@
+definition_version: 2
+entities:
+  jewelry_supply_chain:
+    type: streamlit
+    identifier:
+      name: JEWELRY_SUPPLY_CHAIN_DASHBOARD
+      database: ANALYTICS
+      schema: CORTEX_APPS
+    query_warehouse: COMPUTE_WH
+    main_file: streamlit_app.py
+    artifacts:
+      - streamlit_app.py

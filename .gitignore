@@ -1,0 +1,31 @@
+.env
+.env.local
+*.pyc
+__pycache__/
+.DS_Store
+data/*.csv
+data/*.json
+.snowflake/
+**/.streamlit/secrets.toml
+*.egg-info/
+dist/
+build/
+.venv/
+.vscode/
+.idea/
+.cursor/
+
+# React app
+react-app/node_modules/
+react-app/.next/
+react-app/.env.local
+react-app/.env
+react-app/snowflake.log
+
+# Dev artifacts
+session_progress.md
+*_progress.md
+*.plan.md
+TODO.md
+SCRATCH.md
+scratch/
